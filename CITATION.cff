@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in scientific work, please cite the paper
+  listed under preferred-citation.
+type: software
+title: traffic-flow-models
+abstract: >-
+  A Python library for macroscopic traffic flow simulation on highway
+  networks, implementing the Cell Transmission Model (CTM) and METANET on a
+  common network representation, with ramp-metering controllers and
+  calibration tools.
+authors:
+  - family-names: Schlapbach
+    given-names: Julius
+    affiliation: ETH Zurich
+repository-code: "https://github.com/sjschlapbach/traffic_flow_models"
+url: "https://sjschlapbach.github.io/traffic_flow_models/"
+license: MIT
+keywords:
+  - macroscopic traffic flow model
+  - cell transmission model
+  - METANET
+  - ramp metering
+  - highway network simulation
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Unified Open-Source Framework for Macroscopic Traffic Flow Modelling on
+    Highway Networks
+  authors:
+    - family-names: Schlapbach
+      given-names: Julius
+    - family-names: Makridis
+      given-names: Michail A.
+    - family-names: Kouvelas
+      given-names: Anastasios
+  collection-title: 26th Swiss Transport Research Conference (STRC 2026)
+  year: 2026
+  month: 5
+  doi: 10.3929/ethz-c-000810388
+  url: "https://doi.org/10.3929/ethz-c-000810388"
+  publisher:
+    name: ETH Zurich
+  conference:
+    name: 26th Swiss Transport Research Conference (STRC 2026)
+    city: Ascona
+    country: CH

@@ -11,7 +11,7 @@ Published to PyPI as `traffic-flow-models` (version in `pyproject.toml`), MIT li
 
 ## Academic context
 
-Companion codebase for J. Schlapbach, K. K. Vuppala Narasimha, A. Kouvelas, M. A. Makridis, *"Macroscopic Traffic Flow Modelling on Highway Networks: An Open-Source Computational Framework,"* 26th Swiss Transport Research Conference (STRC), Ascona, May 2026. Written at IVT, ETH Zurich, as part of the maintainer's doctoral research. Published research claims may rest on the simulation and calibration output, so correctness and reproducibility matter a lot.
+Companion codebase for J. Schlapbach, M. Makridis, A. Kouvelas, *"Unified Open-Source Framework for Macroscopic Traffic Flow Modelling on Highway Networks,"* 26th Swiss Transport Research Conference (STRC), Ascona, May 2026, DOI 10.3929/ethz-c-000810388 (citation in `README.md`, `docs/index.md` and `CITATION.cff`, keep the three in sync). Written at IVT, ETH Zurich, as part of the maintainer's doctoral research. Published research claims may rest on the simulation and calibration output, so correctness and reproducibility matter a lot.
 
 ## Scope boundary
 

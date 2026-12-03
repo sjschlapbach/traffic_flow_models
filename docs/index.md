@@ -82,9 +82,24 @@ See the [Quickstart guide](getting-started/quickstart.md) for a complete worked 
 
 ## Citation
 
-If you use this library in your research, please cite:
+Whenever you use this library in scientific work, please cite the accompanying paper. It also describes the framework in detail and contains further results, such as model comparisons, ramp-metering case studies and calibration experiments.
 
-> J. Schlapbach, K. K. Vuppala Narasimha, A. Kouvelas, M. A. Makridis, _"Macroscopic Traffic Flow Modelling on Highway Networks: An Open-Source Computational Framework"_, 26th Swiss Transport Research Conference (STRC), Ascona, May 2026. DOI: `[to be added upon publication]`
+> Schlapbach, J., Makridis, M. A., & Kouvelas, A. (2026). Unified open-source framework for macroscopic traffic flow modelling on highway networks. In _26th Swiss Transport Research Conference (STRC 2026)_. ETH Zurich. [https://doi.org/10.3929/ethz-c-000810388](https://doi.org/10.3929/ethz-c-000810388)
+
+```bibtex
+@inproceedings{schlapbach2026unified,
+  author    = {Schlapbach, Julius and Makridis, Michail A. and Kouvelas, Anastasios},
+  title     = {Unified Open-Source Framework for Macroscopic Traffic Flow Modelling on Highway Networks},
+  booktitle = {26th Swiss Transport Research Conference (STRC 2026)},
+  address   = {Ascona, Switzerland},
+  month     = May,
+  year      = {2026},
+  publisher = {ETH Zurich},
+  doi       = {10.3929/ethz-c-000810388},
+  url       = {https://doi.org/10.3929/ethz-c-000810388},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+```
 
 ---
 
