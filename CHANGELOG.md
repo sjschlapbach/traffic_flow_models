@@ -1,3 +1,10 @@
+## [1.2.1] - 2026-12-03
+
+### Miscellaneous Tasks
+
+- *(release)* Update changelog for version 1.2.0
+- Update citation to published paper
+- *(release)* V1.2.1
 ## [1.2.0] - 2026-11-22
 
 ### Enhancements
